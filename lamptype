@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "Script name: $0"
+echo "First lamp: $1"
+echo "Second lamp: $2"
+echo "Total arguments: $#"

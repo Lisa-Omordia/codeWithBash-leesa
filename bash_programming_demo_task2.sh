@@ -58,6 +58,6 @@ languages+=("$new_tool")
 languageSort=($(printf "%s\n" "${languages[@]}" | sort))
 
 log "After updating with read - Original array: ${languages[@]}"
-log "After updating with read - SORTED array: ${languageSort[@]}"
+echo "After updating with read - SORTED array: ${languageSort[@]}"
 
 echo -e "SETUP\v SUCCESSFULLY\v COMPLETED!!"
